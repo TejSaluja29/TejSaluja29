@@ -1,56 +1,82 @@
+
 # Hi there, I'm Tejveer! 👋
 
-I am a **Computer Science student at Western University** with a passion for building efficient systems, exploring data-driven insights, and developing impactful software. Through my courses, I've learned **Data Structures and Algorithms, Systems Tools, Software Engineering, Computer Organizations and Architecture, Data Science, Database Design, and Discrete Math/Structures**
+I'm a **Computer Science student at Western University** interested in data engineering, machine learning, and software engineering.
+
+I enjoy building data pipelines, designing databases, developing analytical models, and turning raw data into meaningful insights.
+
+My academic background includes Data Structures and Algorithms, Database Design, Software Engineering, Computer Architecture, Data Science, Systems Tools, and Discrete Mathematics.
 
 ---
 
-## 🏆 Recent Highlights
-* **Finalist @ Western Actuarial Case Competition 2026:** Placed in the **Top 4** by building a logistic regression model in Python to predict customer churn and designing a strategic triage system.
+## 🏆 Achievements
+
+- **Finalist — Western Actuarial Case Competition 2026:** Placed in the Top 4 by developing a logistic regression model to predict customer churn and designing a strategic customer triage system.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
-### Languages & Core
-![My Skills](https://skillicons.dev/icons?i=java,python,c,mysql,html,css,js)
-> Learning **ARM Assembly**
-### Frameworks & Tools
-![My Skills](https://skillicons.dev/icons?i=react,sklearn,bash,git)
-> *Proficient in **Pandas, NumPy, and MatPlotLib** for data analysis and visualization.*
+### Languages
+![Skills](https://skillicons.dev/icons?i=python,java,c,mysql,js,html,css,bash,firebase,sklearn)
 
-### Environments
-![My Skills](https://skillicons.dev/icons?i=github,vscode,maven,npm)
+### Data Engineering & Analytics
 
----
+- **Databases:** DuckDB, MySQL, Firebase Firestore
+- **SQL:** Window functions, CTEs, joins, query execution plans
+- **Data Engineering:** ETL pipelines, dbt, data modeling, API ingestion and data validation
+- **Automation:** GitHub Actions, CI/CD, scheduled workflows
+- **Machine Learning:** Scikit-learn, Pandas, NumPy
+- **Visualization:** Power BI, Matplotlib
 
-## 📌 Interests:
+### Frameworks, Platforms & Development Tools
 
-* *Software Engineering*
-* *Data Science*
-* *Systems Development*
-
----
-
-## 🎯 My Goals
-* **Internship 2026:** Currently seeking opportunities to apply my skills in a professional software engineering or data science environment.
-* **Continuous Learning:** Deepening my understanding of machine learning pipelines and high-performance computing.
+![Tools](https://skillicons.dev/icons?i=react,firebase,git,github,vscode,maven,npm)
 
 ---
 
 ## 📂 Featured Projects
 
-### Data Science:
-![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=TejSaluja29&repo=insurance-churn-case&theme=tokyonight)
+### 💱 [Canadian FX Anomaly Monitor](https://github.com/TejSaluja29/Canadian-FX-anomaly-monitor)
 
-### Systems Design
-![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=TejSaluja29&repo=Restaurant-Database&theme=tokyonight)
+An end-to-end data engineering pipeline with automated scheduling for monitoring USD/CAD exchange rates and identifying unusual market movements.
+
+**Tech Stack:** Python, SQL, DuckDB, dbt, GitHub Actions, Power BI
+
+### 📊 [Insurance Customer Churn Prediction](https://github.com/TejSaluja29/insurance-churn-case)
+
+A machine learning project focused on predicting customer churn and developing actionable customer retention strategies.
+
+**Tech Stack:** Python, Scikit-learn, Pandas, NumPy
+
+### 🗄️ [Restaurant Database Management System](https://github.com/TejSaluja29/Restaurant-Database)
+
+A relational database project focused on database design and structured restaurant data management.
+
+**Tech Stack:** C
+
+---
+
+## 📌 Areas of Interest
+
+- Data Engineering
+- Machine Learning
+- Software Engineering
+- Database Systems
+- Financial Data Analytics
+
+---
+
+## 🎯 Current Focus
+
+- Seeking internship opportunities in data engineering, machine learning and software engineering.
+- Developing my skills in SQL, data modeling and automated data pipelines.
+- Exploring scalable data infrastructure and machine learning systems.
 
 ---
 
 ## 📫 Let's Connect
-* **LinkedIn:** https://www.linkedin.com/m/in/tejveer-saluja/
-* **Email:** tejveersaluja29@gmail.com
 
----
-### ✍️ *"A computer would deserve to be called intelligent if it could deceive a human into believing that it was human."*
-### — Alan Turing
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/m/in/tejveer-saluja/)
+
+**Email:** tejveersaluja29@gmail.com
